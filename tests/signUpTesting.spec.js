@@ -1,0 +1,25 @@
+import { test, expect } from './automationFixture';
+
+test('signUpTest', async ({landingPage, signUpPage}) => {
+    await landingPage.launchTheApp()
+    await landingPage.enterEmailLanding("priyanshu@abc.com")
+    await landingPage.clickOnSignUpLogo()
+    await signUpPage.launchTheApp()
+    await signUpPage.uploadFiles()
+    await signUpPage.enterFirstName("Priyanshu")
+    await signUpPage.enterLastName("Pandey")
+    await signUpPage.enterAddress("Sector 34")
+    await signUpPage.enterEmail("priyanshu@abc.com")
+    await signUpPage.enterPhoneNumber("9123456789")
+    await signUpPage.selectGender()
+    await signUpPage.selectAllHobbies()
+    await signUpPage.selectLanguageBox()
+    await signUpPage.enterSkill("Java")
+    await signUpPage.enterCountry()
+    await signUpPage.enterYearDOB("2002")
+    await signUpPage.enterMonthDOB("January")
+    await signUpPage.enterDateDOB("6")
+    await signUpPage.enterPassword("12345678")
+    await signUpPage.enterConfirmPassword("12345678")
+    await signUpPage.clickOnSubmit()
+});
